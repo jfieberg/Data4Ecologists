@@ -23,19 +23,6 @@ meadowPlots
 \description{
 A simulated dataset created for teaching regression modeling concepts, specifically categorical variable coding, interactions, and comparing polynomials with natural cubic splines.
 }
-\details{
-This dataset was simulated to support a peer-review exam exercise covering:
-\itemize{
-\item Treating discrete numeric identifiers (\code{transect_id}) as factors rather than continuous linear predictors.
-\item Interpreting main effects and reference (treatment) coding in the presence of a \code{habitat * moisture_idx} interaction.
-\item Comparing raw vs. orthogonal polynomials and natural cubic splines (\code{\link[splines]{ns}}) for nonlinear effects of elevation.
-}
-
-The true data-generating process includes a non-monotonic transect effect,
-differing soil moisture slopes across habitats (positive in \code{Alpine},
-near zero in \code{Meadow}, negative in \code{Shrubland}), and a smooth
-unimodal elevation curve peaking near 1750 m.
-}
 \examples{
 data(meadowPlots)
 head(meadowPlots)
