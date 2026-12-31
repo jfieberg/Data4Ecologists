@@ -31,6 +31,7 @@ This package contains several data sets associated with the book, *Statistics fo
 - **HrData**: data containing the size of wolf home ranges, extent of linear features, and primary productivity (from Dickie et al. 2022).
 - **Kelp**: data from a study of the effect of various environmental factors on the shallow (upper) distributional limit of the subtidal kelp *Macrocystis pyrifera*.
 - **longnosedace**: abundance data of longnose dace (*Rhinichthys cataractae*) and in-stream variables collected from the Maryland Biological Stream Survey.
+- **meadowPlots**: A simulated dataset created for teaching regression modeling concepts, specifically categorical variable coding, interactions, and comparing polynomials with natural cubic splines.
 - **nestocc**: nest occupancy data from a study of mallard nest boxes in Minnesota.
 - **parasitoidlifespan**:  survival data collected for a parasitoid (*Aphelinus certus*) of the soybean aphid (*Aphis glycines*) over a range of host densities using a laboratory assay (from Miksanek & Heimpel, 2020).
 - **partialr**: simulated data set used to demonstrate added-variable and component + residual plots
