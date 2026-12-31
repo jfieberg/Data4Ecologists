@@ -47,6 +47,7 @@ This package contains several data sets associated with the book, *Statistics fo
 - **sockeye**: estimates of Sockeye salmon in the Fraser River that pass through a monitoring station at Mission and that eventually spawn or are caught up river.
 - **SoilChem**: phosphorus levels in sediment measured two different ways.
 - **Swallowtail**: Swallowtail butterfly wing and tail measurements
+- **treefrogPhoto**:  Data from a randomized complete block mesocosm experiment investigating how larval photoperiod regimes (day length) influence metamorphic traits, post-metamorphic growth, and thermal tolerance in gray treefrogs.
 - **trombone**: comparison of 5 experimental practice conditions for 30 trombonists from 3 colleges.  
 - **trunkfl**: data set containing measurements of trunk flare diameter and diameter at breast height for different species of trees in Minnesota cities. The data were collected for the purpose of developing predictive models to inform management planning for city streets trees with the goal of reducing sidewalk damage.
 - **willowtits**: detection/non-detection and counts  of willow tits (*Poecile montanus*) during the Swiss Survey of Common Breeding Birds. 
